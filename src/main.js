@@ -1,4 +1,4 @@
-const { rateJoke } = require("./rateJokes");
+const { rateJoke } = require("./rateJoke");
 const core = require("@actions/core");
 
 async function run() {
